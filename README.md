@@ -19,6 +19,14 @@ I build systems software in C and C++ and applications in Kotlin, TypeScript, an
 
 These entries describe work I did during the program. Some survive as partial snapshots, so the entries focus on the features I built and what I learned.
 
+### minishell
+
+I worked with a teammate on a Unix-style shell in C. It brought together an interactive prompt, command parsing, environment-variable expansion, and execution of built-ins and external programs. A later surviving snapshot includes pipelines, input and output redirection, and heredocs. The project taught me how a shell connects processes through file descriptors and how descriptor ownership affects when a pipeline finishes.
+
+### minitalk
+
+I wrote a C client and server that send text between Unix processes using `SIGUSR1` and `SIGUSR2`. The client encodes each byte as bits and waits for an acknowledgment before sending the next bit. The project taught me how to design a small message protocol and coordinate two processes with signals.
+
 ### ft_transcendence
 
 I built the web platform for a Pong project end to end using Vue, NestJS, and PostgreSQL. My work covered signup and login, JWT sessions, TOTP two-factor authentication, user profiles, and friend requests. I also set up the frontend, API, and database in Docker Compose.
